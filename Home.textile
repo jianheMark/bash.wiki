@@ -1,1 +1,1 @@
-Conditional Statements: You don't need to quote variables inside  [[ ]]
+Conditional Statements: You don't need to quote variables inside  [[ ]] double bracket[[]]
