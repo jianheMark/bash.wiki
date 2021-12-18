@@ -4,6 +4,7 @@
 * How can I get the source directory of a Bash script from within the script itself? https://stackoverflow.com/questions/59895/how-can-i-get-the-source-directory-of-a-bash-script-from-within-the-script-itsel    
 * [bash autocomplete behaving strangely after update](https://askubuntu.com/questions/529999/bash-autocomplete-behaving-strangely-after-update)
 * example for get the extension of the file. 
+
 `~% FILE="example.tar.gz"
 ~% echo "${FILE%%.*}"
 example
