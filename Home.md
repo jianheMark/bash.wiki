@@ -6,15 +6,14 @@
 * example for get the extension of the file. 
 
 `~% FILE="example.tar.gz"`
-~% echo "${FILE%%.*}"
-example
+`~% echo "${FILE%%.*}"`    
+example     
 
-~% echo "${FILE%.*}"
-example.tar
+`~% echo "${FILE%.*}"`   
+example.tar   
 
-~% echo "${FILE#*.}"
-tar.gz
-
-~% echo "${FILE##*.}"
-gz `
+`~% echo "${FILE#*.}"`   
+tar.gz   
+`~% echo "${FILE##*.}"`
+gz 
 
