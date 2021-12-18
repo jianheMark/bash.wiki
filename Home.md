@@ -5,7 +5,7 @@
 * [bash autocomplete behaving strangely after update](https://askubuntu.com/questions/529999/bash-autocomplete-behaving-strangely-after-update)
 * example for get the extension of the file. 
 
-`~% FILE="example.tar.gz"
+`~% FILE="example.tar.gz"`
 ~% echo "${FILE%%.*}"
 example
 
