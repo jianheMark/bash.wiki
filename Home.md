@@ -17,3 +17,8 @@ tar.gz
 `~% echo "${FILE##*.}"`
 gz 
 
+
+-----
+^ meaning in VIM: To the first non-blank character of that line.
+* **>>>** meaning:  https://unix.stackexchange.com/questions/80362/what-does-mean
+
