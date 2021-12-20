@@ -21,4 +21,6 @@ gz
 -----
 ^ meaning in VIM: To the first non-blank character of that line.
 * **>>>** meaning:  https://unix.stackexchange.com/questions/80362/what-does-mean
+* `$*`is to list all the command line arguments.   
+* `$#` denoted to total number of command line arguments.
 
