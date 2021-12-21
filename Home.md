@@ -35,6 +35,10 @@ arg1 OP arg2
         equal to arg2, respectively. Arg1 and arg2 may be positive or negative
         integers. When used with the [[ command, Arg1 and Arg2 are evaluated as
         arithmetic expressions.
-
+* `c` is meant to be the simplest locale. You could also say that while the other locales are for humans, the C locale is for computers. In the C locale, characters are single bytes, the charset is ASCII (well, is not required to, but in practice will be in the systems most of us will ever get to use), the sorting order is based on the byte values¹, the language is usually US English (though for application messages (as opposed to things like month or day names or messages by system libraries), it's at the discretion of the application author) and things like currency symbols are not defined. 
+        You generally run a command with LC_ALL=C to avoid the user's settings to interfere with your script.
+        For instance, if you want `[a-z]` to match the 26 ASCII characters from
+        a to z, you have to set `LC_ALL=C`
+* https://unix.stackexchange.com/questions/87745/what-does-lc-all-c-do
 
 
