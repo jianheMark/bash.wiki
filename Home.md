@@ -27,3 +27,14 @@ gz
 * A tty is a terminal (it stands for teletype - the original terminals used a line printer for output and a keyboard for input!). A terminal is a basically just a user interface device that uses text for input and output.
 A pty is a pseudo-terminal - it's a software implementation that appears to the attached program like a terminal, but instead of communicating directly with a "real" terminal, it transfers the input and output to another program.
 For example, when you ssh in to a machine and run ls, the ls command is sending its output to a pseudo-terminal, the other side of which is attached to the SSH daemon.
+* Bash Conditional Expresion: 
+arg1 OP arg2
+        OP is one of ‘-eq’, ‘-ne’, ‘-lt’, ‘-le’, ‘-gt’, or ‘-ge’. These
+        arithmetic binary operators return true if arg1 is equal to, not equal
+        to, less than, less than or equal to, greater than, or greater than or
+        equal to arg2, respectively. Arg1 and arg2 may be positive or negative
+        integers. When used with the [[ command, Arg1 and Arg2 are evaluated as
+        arithmetic expressions.
+
+
+
