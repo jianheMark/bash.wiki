@@ -41,4 +41,8 @@ arg1 OP arg2
         a to z, you have to set `LC_ALL=C`
 * https://unix.stackexchange.com/questions/87745/what-does-lc-all-c-do
 * `/dev/null` accepts and discards all input; produces no output (always returns an end-of-file indication on a read). 
-
+* `ls -l file_doesnot_exists > /dev/null`
+`ls: cannot access file_doesnot_exists: No such file or directory`
+Despite I'm redirecting output to /dev/null, it is printed in the terminal.
+It is because we are not redirecting error output to /dev/null, 
+so in order to redirect error output as well, it is required to add 2>&1:
