@@ -40,5 +40,5 @@ arg1 OP arg2
         For instance, if you want `[a-z]` to match the 26 ASCII characters from
         a to z, you have to set `LC_ALL=C`
 * https://unix.stackexchange.com/questions/87745/what-does-lc-all-c-do
-
+* `/dev/null` accepts and discards all input; produces no output (always returns an end-of-file indication on a read). 
 
