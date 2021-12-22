@@ -1,0 +1,8 @@
+
+`set o`: To disable an option within a script, use set +o option-name or set +option-abbrev.
+* https://tldp.org/LDP/abs/html/options.html#NOCLOBBERREF   
+* `&2>&1`   & is only interpreted to mean "file descriptor" in the context of redirections.
+        Writing command &2>& is parsed as command & and 2>&1,
+        i.e. "run command in the background,
+         then run the command 2 and redirect its stdout into its stdout"
+* test
