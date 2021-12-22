@@ -5,4 +5,5 @@
         Writing command &2>& is parsed as command & and 2>&1,
         i.e. "run command in the background,
          then run the command 2 and redirect its stdout into its stdout"
-* test
+* `sudo rm path/to/file1 path/to/file2` remove multi files.
+
