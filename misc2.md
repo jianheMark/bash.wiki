@@ -8,4 +8,6 @@
 * `sudo rm path/to/file1 path/to/file2` remove multi files.
 * https://askubuntu.com/questions/280768/how-to-rename-a-file-in-terminal ||
   `mv /home/user/my_static /home/user/static`
+* Ctrl + u, delete current command. 
+* https://stackoverflow.com/questions/17890904/how-do-you-select-text-in-vim
 
