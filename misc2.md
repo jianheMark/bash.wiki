@@ -10,4 +10,6 @@
   `mv /home/user/my_static /home/user/static`
 * Ctrl + u, delete current command. 
 * https://stackoverflow.com/questions/17890904/how-do-you-select-text-in-vim
-
+* `$?` : Expands to the exit status of the most recently executed foreground pipeline.
+* vim -p aws_users_all.txt aws_environments_all.txt aws_account_numbers.txt
+* :open multi files at the same time.
