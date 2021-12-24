@@ -13,3 +13,6 @@
 * `$?` : Expands to the exit status of the most recently executed foreground pipeline.
 * vim -p aws_users_all.txt aws_environments_all.txt aws_account_numbers.txt
 * :open multi files at the same time.
+* [comment and uncomment lines in
+* vim](https://stackoverflow.com/questions/1676632/whats-a-quick-way-to-comment-uncomment-lines-in-vim/1676690)
+
