@@ -15,4 +15,6 @@
 * :open multi files at the same time.
 * [comment and uncomment lines in
 * vim](https://stackoverflow.com/questions/1676632/whats-a-quick-way-to-comment-uncomment-lines-in-vim/1676690)
-
+* How to delete non-empty directory in Termianl: `rm -rf your/directory`
+* [How to split window, with one window as vim](https://stackoverflow.com/questions/38329792/is-it-possible-to-split-a-window-in-vim-vi-with-a-terminal)
+* 
