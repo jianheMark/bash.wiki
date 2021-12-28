@@ -17,4 +17,17 @@
 * vim](https://stackoverflow.com/questions/1676632/whats-a-quick-way-to-comment-uncomment-lines-in-vim/1676690)
 * How to delete non-empty directory in Termianl: `rm -rf your/directory`
 * [How to split window, with one window as vim](https://stackoverflow.com/questions/38329792/is-it-possible-to-split-a-window-in-vim-vi-with-a-terminal)
-* 
+* [Vim how to yank range of lines](https://stackoverflow.com/questions/2023015/vim-yanking-range-of-lines) 
+* [Linux Permission](https://phoenixnap.com/kb/linux-file-permissions)
+* [How to clear/delete the current line from
+  terminal](https://stackoverflow.com/questions/9679776/how-do-i-clear-delete-the-current-line-in-terminal)
+  CTRL + U  To * clear up to the beginning. 
+  If you want to keep the history, you can use Alt+Shift+# to make it a comment.
+  * Try this ls -d `*/` to list directories within the current directory.
+* Check if a string begins with some value.  
+        `[[ $a == z* ]]  ` refer to true if $a begin with a "z"
+        `[[ $a == "z*" ]] ` true if $a is literal equal to z* 
+* [count number of line in git
+  repository](https://stackoverflow.com/questions/4822471/count-number-of-lines-in-a-git-repositoryi)
+  `git ls-files` list of files tracked by git.
+* `sleep 5s` wait 5 seconds. `sleep 5h` wait 5 hours.
