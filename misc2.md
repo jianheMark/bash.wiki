@@ -31,3 +31,5 @@
   repository](https://stackoverflow.com/questions/4822471/count-number-of-lines-in-a-git-repositoryi)
   `git ls-files` list of files tracked by git.
 * `sleep 5s` wait 5 seconds. `sleep 5h` wait 5 hours.
+*  [all about dollar sign](https://stackoverflow.com/questions/5163144/what-are-the-special-dollar-sign-shell-variables)
+* 
