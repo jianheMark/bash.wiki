@@ -32,4 +32,7 @@
   `git ls-files` list of files tracked by git.
 * `sleep 5s` wait 5 seconds. `sleep 5h` wait 5 hours.
 *  [all about dollar sign](https://stackoverflow.com/questions/5163144/what-are-the-special-dollar-sign-shell-variables)
-* 
+* [Redirect all the output to file in
+  Bash](https://stackoverflow.com/questions/6674327/redirect-all-output-to-file-in-bash)
+  means Direct the stderr also to the output.
+  
