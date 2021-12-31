@@ -35,4 +35,10 @@
 * [Redirect all the output to file in
   Bash](https://stackoverflow.com/questions/6674327/redirect-all-output-to-file-in-bash)
   means Direct the stderr also to the output.
-  
+* [grep continus stream
+  search](https://stackoverflow.com/questions/7161821/how-to-grep-a-continuous-stream?answertab=votes#tab-topo)
+  `less +F <file>
+ctrl + c
+/<search term>
+<enter>
+shift +
