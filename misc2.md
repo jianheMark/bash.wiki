@@ -44,4 +44,8 @@
         shift + F`
 * Get current time in seconds sinec EPOCH. `date +%s`
 * [get-nth-line-from-a-file](https://stackoverflow.com/questions/6022384/bash-tool-to-get-nth-line-from-a-file). `sed '10q;d' test.txt` will get you the 10th line of the file.
+* [match 1 space and - in bash](https://stackoverflow.com/questions/28256178/how-can-i-match-spaces-with-a-regexp-in-bash) 
+  `rg read[[:space:]][-]p .` to match "read  -p"
   
+* 
+
