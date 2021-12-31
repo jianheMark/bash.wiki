@@ -42,3 +42,6 @@
         /<search term>
         <enter>
         shift + F`
+* Get current time in seconds sinec EPOCH. `date +%s`
+* [get-nth-line-from-a-file](https://stackoverflow.com/questions/6022384/bash-tool-to-get-nth-line-from-a-file). `sed '10q;d' test.txt` will get you the 10th line of the file.
+  
