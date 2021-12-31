@@ -37,8 +37,8 @@
   means Direct the stderr also to the output.
 * [grep continus stream
   search](https://stackoverflow.com/questions/7161821/how-to-grep-a-continuous-stream?answertab=votes#tab-topo)
-  `less +F <file>
-ctrl + c
-/<search term>
-<enter>
-shift +
+       `less +F <file>
+        ctrl + c
+        /<search term>
+        <enter>
+        shift + F`
