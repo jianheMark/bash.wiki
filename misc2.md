@@ -47,5 +47,6 @@
 * [match 1 space and - in bash](https://stackoverflow.com/questions/28256178/how-can-i-match-spaces-with-a-regexp-in-bash) 
   `rg read[[:space:]][-]p .` to match "read  -p"
   
+* [Automatic exit from Bash shell script on error](https://stackoverflow.com/questions/2870992/automatic-exit-from-bash-shell-script-on-error000)
+* `tail -n +2 "$FILE"`  [remove the first line of a text file](https://stackoverflow.com/questions/339483/how-can-i-remove-the-first-line-of-a-text-file-using-bash-sed-script)
 * 
-
