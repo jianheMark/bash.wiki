@@ -49,4 +49,6 @@
   
 * [Automatic exit from Bash shell script on error](https://stackoverflow.com/questions/2870992/automatic-exit-from-bash-shell-script-on-error000)
 * `tail -n +2 "$FILE"`  [remove the first line of a text file](https://stackoverflow.com/questions/339483/how-can-i-remove-the-first-line-of-a-text-file-using-bash-sed-script)
-* 
+* [awk](https://stackoverflow.com/questions/2609552/how-can-i-use-as-an-awk-field-separator) 
+> Awk syntax looks like (pattern){action}. If pattern (mostly a conditional statement) is true, action is executed. If pattern is not available, true is implied. Here the pattern is /1/ which states is regex 1 matched in the current record $0.
+
