@@ -1,5 +1,8 @@
 * [How to get random from bash] (https://stackoverflow.com/questions/2153882/how-can-i-shuffle-the-lines-of-a-text-file-on-the-unix-command-line-or-in-a-shel/2153889#2153889) 
  `cat myfile | awk 'BEGIN{srand();}{print rand()"\t"$0}' | sort -k1 -n | cut -f2- > myfile.shuffled` 
- cut > https://man7.org/linux/man-pages/man1/cut.1.html
- strand>  https://www.gnu.org/software/gawk/manual/gawk.html
-
+    cut > https://man7.org/linux/man-pages/man1/cut.1.html    
+    strand>  https://www.gnu.org/software/gawk/manual/gawk.html    
+> CAUTION: In most awk implementations, including gawk, rand() starts generating numbers from the same starting number, or seed, each time you run awk.45 Thus, a program generates the same results each time you run it. The numbers are random within one awk run but predictable from run to run. This is convenient for debugging, but if you want a program to do different things each time it is used, you must change the seed to a value that is different in each run. To do this, use srand().
+[use multi delimiters in
+awk](https://stackoverflow.com/questions/12204192/using-multiple-delimiters-in-awk)
+ `awk -F'[/=]' -v OFS="\t" '{print $3,$5,$8}' file`
