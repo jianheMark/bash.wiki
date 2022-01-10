@@ -6,3 +6,7 @@
 [use multi delimiters in
 awk](https://stackoverflow.com/questions/12204192/using-multiple-delimiters-in-awk)
  `awk -F'[/=]' -v OFS="\t" '{print $3,$5,$8}' file`
+ [pirnt second to last column field in awk
+ ](https://stackoverflow.com/questions/2096490/print-second-to-last-column-field-in-awk)
+ `awk '{print $(NF-1)}'
+* [awk delete duplicated lines in a file without sorting.](https://stackoverflow.com/questions/1444406/how-to-delete-duplicate-lines-in-a-file-without-sorting-it-in-unix) 
