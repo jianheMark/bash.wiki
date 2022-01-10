@@ -10,3 +10,6 @@ awk](https://stackoverflow.com/questions/12204192/using-multiple-delimiters-in-a
  ](https://stackoverflow.com/questions/2096490/print-second-to-last-column-field-in-awk)
  `awk '{print $(NF-1)}'
 * [awk delete duplicated lines in a file without sorting.](https://stackoverflow.com/questions/1444406/how-to-delete-duplicate-lines-in-a-file-without-sorting-it-in-unix) 
+* [How to escape single quote inside
+  awk](https://stackoverflow.com/questions/9899001/how-to-escape-a-single-quote-inside-awk/23118995#23118995)
+  example: `awk -v q=\' '{print q $0 q }' <<<'test me'`
