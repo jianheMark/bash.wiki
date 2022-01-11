@@ -13,3 +13,8 @@ awk](https://stackoverflow.com/questions/12204192/using-multiple-delimiters-in-a
 * [How to escape single quote inside
   awk](https://stackoverflow.com/questions/9899001/how-to-escape-a-single-quote-inside-awk/23118995#23118995)
   example: `awk -v q=\' '{print q $0 q }' <<<'test me'`
+* [using awk to print {i,j} element](https://stackoverflow.com/questions/1506521/select-row-and-element-in-awk)
+*  `  awk -i inplace -v mytext=" EXTRA TEXT" '/^all:/ {$0=$0mytext} 1' file2` ,
+   awk -i inplace > inplace edit file. `/^all:/` match the pattern that line
+   begin with "all". `{$0=$0mytext}` while condition meet, then concatenate the
+   string.    
