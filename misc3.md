@@ -22,4 +22,8 @@ awk](https://stackoverflow.com/questions/12204192/using-multiple-delimiters-in-a
 * [How can I search and replace with
   ripgrep](https://github.com/BurntSushi/ripgrep/blob/master/FAQ.md#how-can-i-search-and-replace-with-ripgrep)
   Example:  `rg -l -i  -ttxt "test" . | xargs sed -i 's/test/test1/g'`
-* 
+* `awk 'BEGIN{if(val==""){print "null or empty"}}'` awk script to evaulate a
+  variable is empty or null. [further
+  reading](https://stackoverflow.com/questions/11952854/how-to-check-if-the-variable-value-in-awk-script-is-null-or-empty)
+  
+  
