@@ -25,5 +25,10 @@ awk](https://stackoverflow.com/questions/12204192/using-multiple-delimiters-in-a
 * `awk 'BEGIN{if(val==""){print "null or empty"}}'` awk script to evaulate a
   variable is empty or null. [further
   reading](https://stackoverflow.com/questions/11952854/how-to-check-if-the-variable-value-in-awk-script-is-null-or-empty)
-  
-  
+* Using awk to uppercasing first letter of words.  
+   `awk '{for(i=1;i<=NF;i++){ $i=toupper(substr($i,1,1)) substr($i,2) }}1' file` 
+  > If length is not present, substr() returns the whole suffix of string that
+  begins at character number start. For example, substr("washington", 5) returns "ington". 
+  link: https://www.gnu.org/software/gawk/manual/gawk.html#String-Functions
+  > [further reading.](If length is not present, substr() returns the whole suffix
+  of string that begins at character number start.)  
