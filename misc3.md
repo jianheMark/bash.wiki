@@ -17,4 +17,9 @@ awk](https://stackoverflow.com/questions/12204192/using-multiple-delimiters-in-a
 *  `  awk -i inplace -v mytext=" EXTRA TEXT" '/^all:/ {$0=$0mytext} 1' file2` ,
    awk -i inplace > inplace edit file. `/^all:/` match the pattern that line
    begin with "all". `{$0=$0mytext}` while condition meet, then concatenate the
-   string.    
+   string.   
+* [awk insert multi lines into a file after specified pattern](https://stackoverflow.com/a/22497489/15603477) 
+* [How can I search and replace with
+  ripgrep](https://github.com/BurntSushi/ripgrep/blob/master/FAQ.md#how-can-i-search-and-replace-with-ripgrep)
+  Example:  `rg -l -i  -ttxt "test" . | xargs sed -i 's/test/test1/g'`
+* 
