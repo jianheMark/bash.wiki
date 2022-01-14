@@ -41,5 +41,10 @@ awk](https://stackoverflow.com/questions/12204192/using-multiple-delimiters-in-a
   treat blank lines as the record separator, and the simple rule `/pattern/`
   causes awk to print any record that matches the pattern, which can be any
   extended regular expression. 
-  
+
+* awk to delete first two lines. `awk 'NR > 2 { print }' file2` 
+  NR:  The total number of input records seen so far.
+
+*
+
   
