@@ -32,3 +32,7 @@ awk](https://stackoverflow.com/questions/12204192/using-multiple-delimiters-in-a
   link: https://www.gnu.org/software/gawk/manual/gawk.html#String-Functions
   > [further reading.](If length is not present, substr() returns the whole suffix
   of string that begins at character number start.)  
+* `awk '{printf $1 OFS $2; for(i=4;i<=NF;i++) printf OFS $i; printf ORS}' file2`
+ or `awk '{$3="";print}' file.txt > new_file && mv new_file file.txt` 
+[delete a column with awk](https://stackoverflow.com/questions/15361632/delete-a-column-with-awk-or-sed)
+* 
