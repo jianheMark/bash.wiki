@@ -35,4 +35,11 @@ awk](https://stackoverflow.com/questions/12204192/using-multiple-delimiters-in-a
 * `awk '{printf $1 OFS $2; for(i=4;i<=NF;i++) printf OFS $i; printf ORS}' file2`
  or `awk '{$3="";print}' file.txt > new_file && mv new_file file.txt` 
 [delete a column with awk](https://stackoverflow.com/questions/15361632/delete-a-column-with-awk-or-sed)
-* 
+* `awk -F, '{print $(NF-1)}' file` [How to get second last field in awk](https://stackoverflow.com/questions/17644000/how-to-get-second-last-field-from-a-cut-command)
+* `awk '/pattern/' RS= input-file`.
+  Setting RS to the empty string makes awk
+  treat blank lines as the record separator, and the simple rule `/pattern/`
+  causes awk to print any record that matches the pattern, which can be any
+  extended regular expression. 
+  
+  
